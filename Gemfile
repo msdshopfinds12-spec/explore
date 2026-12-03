@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 gem "faraday", "2.14.4"
 gem "faraday-retry", "2.4.0"
-gem "github-pages", "~> 232", group: :jekyll_plugins
+gem "github-pages", "~> 233", group: :jekyll_plugins
 gem "json", "3.0.2"
 gem "language_server-protocol", "3.17.0.6"
 gem "nokogiri", "~> 1.19.4"
